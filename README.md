@@ -33,8 +33,10 @@ Reference characteristic curve from the supplied lab record.
 8. Plot the forward and reverse characteristics using the tabulated values and determine the SCR forward resistance from the graph.
 9. Repeat the procedure for another suitable gate current (for example, IG = 1.2 mA) and verify the characteristic
 	8.CIRCUIT DIAGRAM
-	<img width="1453" height="302" alt="Screenshot 2026-11-26 142940" src="https://github.com/user-attachments/assets/0015c587-ebaa-4b42-a8f4-efab64a8a970" />
+	<img width="1467" height="317" alt="Screenshot 2026-11-30 122259" src="https://github.com/user-attachments/assets/5ddfa2e0-b5a0-485a-9971-c2d75bf2c492" />
+
 9.OUTPUT GRAPH:
-<img width="1265" height="362" alt="Screenshot 2026-11-26 143038" src="https://github.com/user-attachments/assets/a35fcfb2-cec4-41a9-89c4-90f0e2680c14" />
+<img width="1462" height="382" alt="Screenshot 2026-11-30 122314" src="https://github.com/user-attachments/assets/0d9297c9-1605-4ee2-a510-93324922011c" />
+
 
 11. RESULT The V-I characteristics of the SCR have been studied and plotted.
